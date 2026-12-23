@@ -12,39 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Linda =====
-[1]Linda       |08:38:35 | 22-12-2026| login OK @lindacrlina | score=4770 rank=956
-[1]Linda       |08:38:35 | 22-12-2026| serverTime=2026-12-22T08:38:35.000Z local=2026-12-22T08:38:35.216Z
+[1]Linda       |08:32:17 | 23-12-2026| login OK @lindacrlina | score=4810 rank=932
+[1]Linda       |08:32:17 | 23-12-2026| serverTime=2026-12-23T08:32:17.000Z local=2026-12-23T08:32:17.806Z
 --> [1]Linda menjalankan: Claim Daily
-[1]Linda       |08:38:36 | 22-12-2026| daily: OK +10 poin score=4780
---> [1]Linda menjalankan: Auto All Tasks (3 pending)
-[1]Linda       |08:38:38 | 22-12-2026| [1/3] e5d70706 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/lindacrlina/status/2135293409833441088
-[1]Linda       |08:38:38 | 22-12-2026| delay 10s...
-[1]Linda       |08:38:49 | 22-12-2026| [2/3] 157f6c52 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/lindacrlina/status/2135293638459935250
-[1]Linda       |08:38:49 | 22-12-2026| delay 10s...
-[1]Linda       |08:39:00 | 22-12-2026| [3/3] f3996e0e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213521601612083 | proof=https://x.com/lindacrlina/status/2135293392293998036
-[1]Linda       |08:39:00 | 22-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Linda       |08:39:02 | 22-12-2026| [1/1] e5d70706 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5d70706-ab7b-4e42-807c-a888aed97f45","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2135216016120836 | proof=https://x.com/lindacrlina/status/2135293511564478391
+[1]Linda       |08:32:19 | 23-12-2026| daily: OK +10 poin score=4820
+--> [1]Linda menjalankan: Auto All Tasks (2 pending)
+[1]Linda       |08:32:20 | 23-12-2026| [1/2] ce53e957 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"ce53e957-267d-4aed-8da5-94645ce01497","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213537012510489 | proof=https://x.com/lindacrlina/status/2135654266837337594
+[1]Linda       |08:32:20 | 23-12-2026| delay 10s...
+[1]Linda       |08:32:32 | 23-12-2026| [2/2] 5ce0eb88 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"ce53e957-267d-4aed-8da5-94645ce01497","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213537012510489 | proof=https://x.com/lindacrlina/status/2135654511759608270
+[1]Linda       |08:32:32 | 23-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Linda       |08:32:33 | 23-12-2026| [1/1] ce53e957 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"ce53e957-267d-4aed-8da5-94645ce01497","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2135370125104894 | proof=https://x.com/lindacrlina/status/2135654245676009550
 --> [1]Linda menjalankan: Watch Anime
-[1]Linda       |08:39:02 | 22-12-2026| watch: semua video sudah completed
+[1]Linda       |08:32:33 | 23-12-2026| watch: semua video sudah completed
 --> [1]Linda menjalankan: Read Article
-[1]Linda       |08:39:03 | 22-12-2026| news: 38/38 artikel selesai dibaca
-[1]Linda       |08:39:04 | 22-12-2026| mint eligibility: {"userId":"1748262990493945856","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@linda_carlina","status":"submitted","revision":"34e3daf9-7011-42bc-8e4b-87e2f9de
-[1]Linda       |08:39:04 | 22-12-2026| news: semua artikel sudah dibaca
+[1]Linda       |08:32:34 | 23-12-2026| news: 38/38 artikel selesai dibaca
+[1]Linda       |08:32:35 | 23-12-2026| mint eligibility: {"userId":"1748262990493945856","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@linda_carlina","status":"submitted","revision":"34e3daf9-7011-42bc-8e4b-87e2f9de
+[1]Linda       |08:32:35 | 23-12-2026| news: semua artikel sudah dibaca
 --> [1]Linda menjalankan: Quiz Anime
 --> [1]Linda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Linda       |08:39:05 | 22-12-2026| music: kedua misi sudah tercapai, stop
-[1]Linda       |08:39:05 | 22-12-2026| mission music-listens-10: sudah diklaim
-[1]Linda       |08:39:05 | 22-12-2026| mission music-minutes-30: sudah diklaim
-[1]Linda       |08:39:05 | 22-12-2026| mission anime-completed-3: sudah diklaim
+[1]Linda       |08:32:36 | 23-12-2026| music: kedua misi sudah tercapai, stop
+[1]Linda       |08:32:36 | 23-12-2026| mission music-listens-10: sudah diklaim
+[1]Linda       |08:32:36 | 23-12-2026| mission music-minutes-30: sudah diklaim
+[1]Linda       |08:32:36 | 23-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Linda menjalankan: Claim Missions
-[1]Linda       |08:39:06 | 22-12-2026| mission music-listens-10: sudah diklaim
-[1]Linda       |08:39:06 | 22-12-2026| mission music-minutes-30: sudah diklaim
-[1]Linda       |08:39:06 | 22-12-2026| mission anime-completed-3: sudah diklaim
+[1]Linda       |08:32:36 | 23-12-2026| mission music-listens-10: sudah diklaim
+[1]Linda       |08:32:36 | 23-12-2026| mission music-minutes-30: sudah diklaim
+[1]Linda       |08:32:36 | 23-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Linda menjalankan: Check Eligibility
 
 --- eligibility [1]Linda ---
-  @lindacrlina | score=4770 rank=956
-  tasks    [########------------] 2/5
+  @lindacrlina | score=4810 rank=932
+  tasks    [##########----------] 2/4
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Linda menjalankan: Read Manga
-[1]Linda       |08:39:08 | 22-12-2026| manga: 0/13 chapter belum completed
+[1]Linda       |08:32:38 | 23-12-2026| manga: 0/13 chapter belum completed
 --> [1]Linda menjalankan: Get Gift
-[1]Linda       |08:39:10 | 22-12-2026| gift: 3/12 belum diterima
-[1]Linda       |08:39:11 | 22-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Linda       |08:39:13 | 22-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Linda       |08:39:16 | 22-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Linda       |08:32:40 | 23-12-2026| gift: 3/12 belum diterima
+[1]Linda       |08:32:41 | 23-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Linda       |08:32:43 | 23-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Linda       |08:32:46 | 23-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Linda menjalankan: Setup Profile
-[1]Linda       |08:39:19 | 22-12-2026| profile: bio="https://x.com/lindacrlina" fav=mony rewardAt=1791688906
-[1]Linda       |08:39:19 | 22-12-2026| profile: bonus sudah diklaim, skip
+[1]Linda       |08:32:48 | 23-12-2026| profile: bio="https://x.com/lindacrlina" fav=mony rewardAt=1791688906
+[1]Linda       |08:32:48 | 23-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Linda menjalankan: Bind Wallet
-[1]Linda       |08:39:20 | 22-12-2026| wallet: sudah terikat 3sjEKDgQs1... (solana)
+[1]Linda       |08:32:49 | 23-12-2026| wallet: sudah terikat 3sjEKDgQs1... (solana)
 
 == RINGKASAN ==
-- Linda: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Linda: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
